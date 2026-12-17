@@ -1,0 +1,42 @@
+---
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quiz Night — Friends of Solway</title>
+<meta name="description" content="Friends of Solway Quiz Night, Friday 5 March 2027 at Wairarapa College Hall. Tables of 8, $200 per table. R18.">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Limelight&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap" rel="stylesheet">
+{% include head.html %}
+<style>
+  body { font-family: 'Nunito', sans-serif; background: #011325; color: #FBF0D5; line-height: 1.6; overflow-x: hidden; }
+  .quiz { padding: 24px 16px 56px; }
+  .poster { display: block; width: 100%; max-width: 680px; height: auto; margin: 0 auto; }
+  .book { max-width: 680px; margin: 20px auto 0; text-align: center; border: 3px solid #E3B44C; outline: 1px solid #E3B44C; outline-offset: 5px; padding: 26px 18px; }
+  .book h2 { font-family: 'Limelight', 'Playfair Display', Georgia, serif; font-weight: 400; color: #F8CE73; font-size: clamp(24px, 6vw, 36px); }
+  .book p { max-width: 440px; margin: 8px auto 18px; }
+  .book-btn { display: inline-block; background: #F8CE73; color: #011325; font: 700 19px 'Playfair Display', Georgia, serif; text-decoration: none; padding: 14px 30px; border-radius: 8px; border: 3px double #011325; box-shadow: 0 0 0 2px #E3B44C; }
+  .book-btn:hover, .book-btn:focus-visible { background: #FBF0D5; }
+  .book a:not(.book-btn) { color: #F8CE73; }
+  .book .book-note { font-size: 13px; margin: 14px auto 0; }
+</style>
+</head>
+<body>
+
+{% include nav.html %}
+
+<main class="quiz">
+  <h1 class="sr-only">Quiz Night</h1>
+  <img class="poster" src="/images/QuizNightPoster.jpg" width="1055" height="1491" alt="Friends of Solway Quiz Night, R18. Friday 5 March 2027, Wairarapa College Hall. Doors open 6:30pm, quiz starts 7:00pm. Tables of 8, $200 per table.">
+    <div class="book">
+      <h2>Bookings open soon</h2>
+      <p>Start gathering your team of eight! All funds raised support Solway Primary School.</p>
+      <a class="book-btn" href="https://www.facebook.com/profile.php?id=61577478982554" target="_blank" rel="noopener">Follow us for updates<span class="sr-only"> (Facebook, opens in a new tab)</span></a>
+      <p class="book-note"><a href="https://www.google.com/maps/search/?api=1&amp;query=Wairarapa+College+Masterton" target="_blank" rel="noopener">Map to Wairarapa College<span class="sr-only"> (opens in a new tab)</span></a><br>Questions? Email <a href="mailto:friendsofsolway@solway.school.nz">friendsofsolway@solway.school.nz</a></p>
+    </div>
+</main>
+
+{% include footer.html %}
+</body>
+</html>
